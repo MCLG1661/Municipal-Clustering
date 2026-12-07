@@ -3,12 +3,12 @@
 # Sustentabilidade e Desenvolvimento nos Municípios Portugueses
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Pandas](https://img.shields.io/static/v1?label=Pandas&message=Data%20Analysis&color=150458&logo=pandas&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458.svg?style=flat&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
 ![K-Means](https://img.shields.io/badge/Clustering-K--Means-green)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-Geospatial%20Analysis-139C5A)
 ![Folium](https://img.shields.io/badge/Folium-Interactive%20Maps-77B829)
-![PORDATA](https://img.shields.io/static/v1?label=Dados&message=PORDATA&color=red)
+![PORDATA](https://img.shields.io/badge/Dados-PORDATA-C62828.svg?style=flat)
 ![CAOP2025](https://img.shields.io/badge/Geodados-CAOP2025-005A9C)
 
 Projeto de **Data Science** que combina análise multivariada, Machine Learning não supervisionado e análise geoespacial para estudar perfis de desenvolvimento e sustentabilidade em **25 municípios portugueses**.

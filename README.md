@@ -3,7 +3,7 @@
 # Sustentabilidade e Desenvolvimento nos Municípios Portugueses
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458.svg?style=flat&logo=pandas&logoColor=white)
+![Pandas](docs/badges/pandas.svg)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange)
 ![K-Means](https://img.shields.io/badge/Clustering-K--Means-green)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-Geospatial%20Analysis-139C5A)
